@@ -1,0 +1,27 @@
+{
+  "name": "fushulun 软件源",
+  "identifier": "com.fushulun.appstore",
+  "subtitle": "个人收集的 IPA",
+  "description": "个人软件源",
+  "apps": [
+    {
+      "name": "GestaltX",
+      "bundleIdentifier": "com.huami.gestultx",
+      "developerName": "huamidev",
+      "subtitle": "MobileGestalt 编辑器",
+      "localizedDescription": "iOS 26.0-27.4 MobileGestalt 编辑工具，地区代码修改、设备预设、备份恢复。",
+      "versions": [
+        {
+          "version": "1.2.4",
+          "buildVersion": "12230121",
+          "date": "2026-12-23",
+          "localizedDescription": "1.2.4",
+          "downloadURL": "https://github.com/fushulun/appstore/releases/download/v1/GestaltX_1.2.4.ipa",
+          "size": 7142403,
+          "minOSVersion": "26.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
