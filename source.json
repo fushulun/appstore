@@ -16,14 +16,33 @@
           "buildVersion": "12230121",
           "date": "2026-12-23",
           "localizedDescription": "1.2.4",
-          "downloadURL": "https://gh-proxy.com/https://github.com/fushulun/appstore/releases/download/v1/GestaltX_1.2.4.ipa",
+          "downloadURL": "https://github.com/fushulun/appstore/releases/download/v1/GestaltX_1.2.4.ipa",
           "size": 7142403,
           "minOSVersion": "26.0"
         }
       ],
-      "iconURL": "https://cdn.jsdelivr.net/gh/fushulun/appstore@main/icon.png"
+      "iconURL": "https://raw.githubusercontent.com/fushulun/appstore/main/icon.png"
+    },
+    {
+      "name": "Reloc",
+      "bundleIdentifier": "dev.reloc.ios",
+      "developerName": "Reloc",
+      "subtitle": "Reloc",
+      "localizedDescription": "Reloc 1.0.7",
+      "iconURL": "https://raw.githubusercontent.com/fushulun/appstore/main/reloc-icon.png",
+      "versions": [
+        {
+          "version": "1.0.7",
+          "buildVersion": "8",
+          "date": "2026-12-23",
+          "localizedDescription": "1.0.7",
+          "downloadURL": "https://github.com/fushulun/appstore/releases/download/v2/Reloc.ipa",
+          "size": 4749498,
+          "minOSVersion": "16.0"
+        }
+      ]
     }
   ],
   "news": [],
-  "iconURL": "https://cdn.jsdelivr.net/gh/fushulun/appstore@main/icon.png"
+  "iconURL": "https://raw.githubusercontent.com/fushulun/appstore/main/icon.png"
 }
