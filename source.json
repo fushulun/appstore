@@ -16,14 +16,14 @@
           "buildVersion": "12230121",
           "date": "2026-12-23",
           "localizedDescription": "1.2.4",
-          "downloadURL": "https://github.com/fushulun/appstore/releases/download/v1/GestaltX_1.2.4.ipa",
+          "downloadURL": "https://gh-proxy.com/https://github.com/fushulun/appstore/releases/download/v1/GestaltX_1.2.4.ipa",
           "size": 7142403,
           "minOSVersion": "26.0"
         }
       ],
-      "iconURL": "https://raw.githubusercontent.com/fushulun/appstore/main/icon.png"
+      "iconURL": "https://cdn.jsdelivr.net/gh/fushulun/appstore@main/icon.png"
     }
   ],
   "news": [],
-  "iconURL": "https://raw.githubusercontent.com/fushulun/appstore/main/icon.png"
+  "iconURL": "https://cdn.jsdelivr.net/gh/fushulun/appstore@main/icon.png"
 }
