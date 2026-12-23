@@ -27,9 +27,9 @@
     {
       "name": "Reloc",
       "bundleIdentifier": "dev.reloc.ios",
-      "developerName": "Reloc",
-      "subtitle": "Reloc",
-      "localizedDescription": "Reloc 1.0.7",
+      "developerName": "Reukix",
+      "subtitle": "外设级虚拟定位",
+      "localizedDescription": "iPhone/iPad 本机外设级虚拟定位工具，免电脑、免配对、免 WiFi。支持定格定位、贴路轨迹模拟、手绘轨迹、虚拟摇杆、GPX 导入导出和快捷指令，iOS 16-27.3 可用，27.4 起失效。项目已停更，仅供开发调试。",
       "iconURL": "https://raw.githubusercontent.com/fushulun/appstore/main/reloc-icon.png",
       "versions": [
         {
@@ -48,8 +48,8 @@
       "name": "液态玻璃助手",
       "bundleIdentifier": "com.zhosix.glass",
       "developerName": "zhosix",
-      "subtitle": "液态玻璃助手",
-      "localizedDescription": "液态玻璃助手 1.0.6",
+      "subtitle": "开启液态玻璃界面",
+      "localizedDescription": "在直板 iPhone 上开启微信、QQ、X、微博、淘宝、小红书、哔哩哔哩、大众点评、TikTok 的液态玻璃界面，只改应用本地实验配置，不注入、不重签、不越狱。支持 iOS 26.0-27.3，依赖沙盒漏洞，风险自负。",
       "category": "utilities",
       "iconURL": "https://raw.githubusercontent.com/fushulun/appstore/main/com-zhosix-glass-icon.png",
       "versions": [
